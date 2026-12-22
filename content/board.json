@@ -1,0 +1,23 @@
+[
+  {
+    "name": { "mr": "ह.भ.प. विठ्ठल पाटील", "en": "H.B.P. Vitthal Patil" },
+    "role": { "mr": "अध्यक्ष", "en": "President" },
+    "photo": "TODO: विठ्ठल पाटील यांचा फोटो",
+    "reviewNote": "TODO: confirm the English spelling of all four names with the sanstha"
+  },
+  {
+    "name": { "mr": "ह.भ.प. डॉ. सदानंद मोरे", "en": "H.B.P. Dr. Sadanand More" },
+    "role": { "mr": "सचिव", "en": "Secretary" },
+    "photo": "TODO: डॉ. सदानंद मोरे यांचा फोटो"
+  },
+  {
+    "name": { "mr": "ह.भ.प. माधवमहाराज शिवणीकर", "en": "H.B.P. Madhavmaharaj Shivanikar" },
+    "role": { "mr": "कार्याध्यक्ष", "en": "Working President" },
+    "photo": "TODO: माधवमहाराज शिवणीकर यांचा फोटो"
+  },
+  {
+    "name": { "mr": "ह.भ.प. निवृत्तीमहाराज नामदास", "en": "H.B.P. Nivruttimaharaj Namdas" },
+    "role": { "mr": "खजिनदार", "en": "Treasurer" },
+    "photo": "TODO: निवृत्तीमहाराज नामदास यांचा फोटो"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  { "id": "sammelan", "type": "photo", "category": "sammelan", "size": "large", "src": "/images/aarti.jpg", "caption": { "mr": "संमेलन", "en": "Sammelan" } },
+  { "id": "wari", "type": "photo", "category": "wari", "src": "/images/dive-ghat.jpg", "caption": { "mr": "वारी", "en": "Wari" } },
+  { "id": "palkhi", "type": "photo", "category": "palkhi", "src": "/images/palkhi.jpg", "caption": { "mr": "पालखी", "en": "Palkhi" } },
+  { "id": "dindi", "type": "photo", "category": "wari", "src": "/images/dindi.jpg", "caption": { "mr": "दिंडी", "en": "Dindi" } },
+  { "id": "video", "type": "video", "category": "wari", "size": "tall", "src": "https://www.youtube.com/watch?v=H07Jez5Yh70", "poster": "/images/hero.jpg", "caption": { "mr": "रिंगण सोहळा (बीबीसी मराठी)", "en": "Ringan (BBC Marathi)" }, "reviewNote": "TODO: BBC video used for now. Replace with the sanstha's own, or confirm" },
+  { "id": "utsav", "type": "photo", "category": "utsav", "src": "/images/bharud.jpg", "caption": { "mr": "उत्सव", "en": "Festival" } },
+  { "id": "pasaydan", "type": "photo", "category": "sammelan", "size": "wide", "src": "/images/devotion.jpg", "caption": { "mr": "पसायदान", "en": "Pasaydan" } },
+  { "id": "kirtan", "type": "photo", "category": "utsav", "src": "/images/kirtan.jpg", "caption": { "mr": "कीर्तन", "en": "Kirtan" } },
+  { "id": "ringan", "type": "photo", "category": "wari", "src": "/images/ringan.jpg", "caption": { "mr": "रिंगण", "en": "Ringan" } },
+  { "id": "talkari", "type": "photo", "category": "wari", "src": "/images/talkari.jpg", "caption": { "mr": "टाळकरी", "en": "Talkari" } },
+  { "id": "pandharpur", "type": "photo", "category": "wari", "src": "/images/pandharpur-temple.jpg", "caption": { "mr": "पंढरपूर मंदिर", "en": "Pandharpur temple" } }
+]

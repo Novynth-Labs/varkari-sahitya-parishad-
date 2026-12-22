@@ -1,0 +1,296 @@
+[
+  {
+    "file": "/images/hero.jpg",
+    "title": "Pandharpur wari",
+    "author": "Shubham Mane 31",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Pandharpur_wari.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of the sammelan or dindi (video tile in the gallery)"
+  },
+  {
+    "file": "/images/varkari-veena.jpg",
+    "title": "Pilgrimage in Palkhi",
+    "author": "Ananddeshpande123",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Pilgrimage_in_Palkhi.JPG",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of the institution (about page)"
+  },
+  {
+    "file": "/images/palkhi-crowd.jpg",
+    "title": "Warkari",
+    "author": "Ashu905",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Warkari.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of a sammelan (home page). This one shows the Wari, not a sammelan"
+  },
+  {
+    "file": "/images/aarti.jpg",
+    "title": "Udi-Bhajan",
+    "author": "Ashu905",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Udi-Bhajan.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of the 13th sammelan (events page and gallery). This one shows an aarti on the Wari, not a sammelan"
+  },
+  {
+    "file": "/images/dindi.jpg",
+    "title": "Dindi",
+    "author": "Ashu905",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Dindi.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of a dindi"
+  },
+  {
+    "file": "/images/dive-ghat.jpg",
+    "title": "Dive ghat",
+    "author": "Ashu905",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Dive_ghat.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of the Wari"
+  },
+  {
+    "file": "/images/palkhi.jpg",
+    "title": "Palkhi Near Saswad",
+    "author": "Omkar.kukade",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Palkhi_Near_Saswad.JPG",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of a palkhi"
+  },
+  {
+    "file": "/images/palkhi-mauli.jpg",
+    "title": "Alandi Palki 08",
+    "author": "van j",
+    "license": {
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Alandi_Palki_08.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of Mauli's palkhi"
+  },
+  {
+    "file": "/images/palkhi-tukoba.jpg",
+    "title": "Tukaram Maharaj palkhi (palanquin) Rath",
+    "author": "Yogee23",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Tukaram_Maharaj_palkhi_(palanquin)_Rath.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of Tukoba's palkhi"
+  },
+  {
+    "file": "/images/ringan.jpg",
+    "title": "DnyaneshwarMaharajPalkhiFestival2ndCircularRingan",
+    "author": "Maheshlonkar",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:DnyaneshwarMaharajPalkhiFestival2ndCircularRingan.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of the ringan"
+  },
+  {
+    "file": "/images/bharud.jpg",
+    "title": "Bharud",
+    "author": "Ashu905",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Bharud.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of a festival (gallery)"
+  },
+  {
+    "file": "/images/talkari.jpg",
+    "title": "Talkari",
+    "author": "Ashu905",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Talkari.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of talkaris"
+  },
+  {
+    "file": "/images/devotion.jpg",
+    "title": "तल्लीन",
+    "author": "Rahul D Chodankar",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%A4%A4%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%E0%A4%A8.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of the Pasaydan. This one shows devotees on the Wari"
+  },
+  {
+    "file": "/images/varkari-walking.jpg",
+    "title": "The Warkari Samaj",
+    "author": "Aaryan Pawar",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:The_Warkari_Samaj.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of the Aadhar Dindi. This one shows other Varkaris"
+  },
+  {
+    "file": "/images/rangoli.jpg",
+    "title": "आषाढी वारी स्वागतासाठी रांगोळी सेवा",
+    "author": "आर्या जोशी",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%A4%86%E0%A4%B7%E0%A4%BE%E0%A4%A2%E0%A5%80_%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%97%E0%A4%A4%E0%A4%BE%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%82%E0%A4%97%E0%A5%8B%E0%A4%B3%E0%A5%80_%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of the Jhadu Santanche Marg drive. This one shows a rangoli made to welcome the Wari"
+  },
+  {
+    "file": "/images/kirtan.jpg",
+    "title": "Harinam Saptah Kirtan",
+    "author": "Gajanan Jagannath Jagdale",
+    "license": {
+      "name": "CC0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Harinam_Saptah_Kirtan.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of a kirtan"
+  },
+  {
+    "file": "/images/pandharpur-temple.jpg",
+    "title": "Pandharpur 2013 Aashad - panoramio (9)",
+    "author": "Udaykumar PR",
+    "license": {
+      "name": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Pandharpur_2013_Aashad_-_panoramio_(9).jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of Pandharpur"
+  },
+  {
+    "file": "/images/vitthal.jpg",
+    "title": "Vitthal statue at Pandharpur",
+    "author": "Shital06",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Vitthal_statue_at_Pandharpur.jpg",
+    "reviewNote": "TODO: photo from the web, used for now. Replace with the sanstha's own photo of the workshop in Nagpur. This one shows a statue of Vitthal"
+  },
+  {
+    "file": "/images/changdev-dnyaneshwar.jpg",
+    "title": "Dnyaneshwar humbles Changdev",
+    "author": "Unknown artist, British Museum",
+    "license": {
+      "name": "Public domain"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Dnyaneshwar_humbles_Changdev.jpg"
+  },
+  {
+    "file": "/images/saints/dnyaneshwar.jpg",
+    "title": "Dnyaneshwar2",
+    "author": "Swapniladitya",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Dnyaneshwar2.jpg",
+    "reviewNote": "TODO: picture from the web. Confirm with the sanstha that it may stand for this saint, or replace it"
+  },
+  {
+    "file": "/images/saints/namdev.jpg",
+    "title": "Namdev maharaj",
+    "author": "Pkumbhare9922",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Namdev_maharaj.JPG",
+    "reviewNote": "TODO: picture from the web. Confirm with the sanstha that it may stand for this saint, or replace it"
+  },
+  {
+    "file": "/images/saints/eknath.jpg",
+    "title": "Eknath 2003 stamp of India",
+    "author": "India Post, Government of India",
+    "license": {
+      "name": "GODL-India",
+      "url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Eknath_2003_stamp_of_India.jpg",
+    "reviewNote": "TODO: picture from the web. Confirm with the sanstha that it may stand for this saint, or replace it"
+  },
+  {
+    "file": "/images/saints/tukaram.jpg",
+    "title": "Tukaram by Raja Ravi Varma",
+    "author": "Anant Shivaji Desai, Ravi Varma Press",
+    "license": {
+      "name": "Public domain"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Tukaram_by_Raja_Ravi_Varma.jpg",
+    "reviewNote": "TODO: picture from the web. Confirm with the sanstha that it may stand for this saint, or replace it"
+  },
+  {
+    "file": "/images/saints/muktabai.jpg",
+    "title": "Muktabai",
+    "author": "India Post, Government of India",
+    "license": {
+      "name": "GODL-India",
+      "url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Muktabai.jpg",
+    "reviewNote": "TODO: picture from the web. Confirm with the sanstha that it may stand for this saint, or replace it"
+  },
+  {
+    "file": "/images/saints/janabai.jpg",
+    "title": "Vitthal - Rukmini Hindu devotees",
+    "author": "Rajeshdahiphale",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Vitthal_-_Rukmini_Hindu_devotees.jpg",
+    "reviewNote": "TODO: the source does not name Janabai. It describes the scene with Vitthal at the grindstone. Confirm or replace"
+  },
+  {
+    "file": "/images/saints/savata-mali.jpg",
+    "title": "Savata mali1",
+    "author": "Sandiperl",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Savata_mali1.jpg",
+    "reviewNote": "TODO: picture from the web. Confirm with the sanstha that it may stand for this saint, or replace it"
+  },
+  {
+    "file": "/images/saints/chokhamela.jpg",
+    "title": "Sant Chokhamela",
+    "author": "AviSonkar",
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Sant_Chokhamela.jpg",
+    "reviewNote": "TODO: shows the murti at the samadhi in Pandharpur. Confirm or replace"
+  }
+]

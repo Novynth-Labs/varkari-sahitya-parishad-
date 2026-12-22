@@ -1,0 +1,15 @@
+[
+  { "number": 1, "place": { "mr": "नाशिक", "en": "Nashik" }, "date": "2012-02" },
+  { "number": 2, "place": { "mr": "नेरूळ, नवी मुंबई", "en": "Nerul, Navi Mumbai" }, "date": "2013" },
+  { "number": 3, "place": { "mr": "शेगांव", "en": "Shegaon" }, "date": "2014" },
+  { "number": 4, "place": { "mr": "नांदेड", "en": "Nanded" }, "date": "2015" },
+  { "number": 5, "place": { "mr": "पुणे", "en": "Pune" }, "date": "2016" },
+  { "number": 6, "place": { "mr": "लातूर", "en": "Latur" }, "date": "2017" },
+  { "number": 7, "place": { "mr": "गोंदिया", "en": "Gondia" }, "date": "2018" },
+  { "number": 8, "place": { "mr": "कोल्हापूर", "en": "Kolhapur" }, "date": "2019" },
+  { "number": 9, "place": { "mr": "जुहू, मुंबई", "en": "Juhu, Mumbai" }, "date": "2020" },
+  { "number": 10, "place": { "mr": "खालापूर", "en": "Khalapur" }, "date": "2021" },
+  { "number": 11, "place": { "mr": "परभणी", "en": "Parbhani" }, "date": "2023" },
+  { "number": 12, "place": { "mr": "रत्नागिरी", "en": "Ratnagiri" }, "date": "2024" },
+  { "number": 13, "place": { "mr": "शिर्डी", "en": "Shirdi" }, "date": "2025", "photo": "/images/aarti.jpg" }
+]

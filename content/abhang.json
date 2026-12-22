@@ -1,0 +1,28 @@
+{
+  "filterSaints": ["dnyaneshwar", "namdev", "eknath", "tukaram", "savata-mali"],
+  "items": [
+    {
+      "id": "sundar-te-dhyan",
+      "saint": "tukaram",
+      "title": { "mr": "सुंदर ते ध्यान उभे विटेवरी।", "en": "Sundar te dhyan ubhe vitevari" },
+      "text": "TODO: संपूर्ण अभंग",
+      "meaning": "TODO: अर्थ व विवेचन",
+      "audio": "TODO: ऑडिओ फाइल (mp3)"
+    },
+    {
+      "id": "kanda-mula-bhaji",
+      "saint": "savata-mali",
+      "title": { "mr": "कांदा मुळा भाजी अवघी विठाबाई माझी।", "en": "Kanda mula bhaji avaghi Vithabai majhi" },
+      "text": "TODO: संपूर्ण अभंग",
+      "meaning": "TODO: अर्थ व विवेचन",
+      "audio": "TODO: ऑडिओ फाइल (mp3)"
+    },
+    {
+      "id": "rup-pahata-lochani",
+      "saint": "dnyaneshwar",
+      "title": { "mr": "रूप पाहतां लोचनीं सुख झालें साजणी।", "en": "Rup pahata lochani sukh jhale sajani" },
+      "text": "TODO: संपूर्ण अभंग",
+      "meaning": "TODO: अर्थ व विवेचन"
+    }
+  ]
+}

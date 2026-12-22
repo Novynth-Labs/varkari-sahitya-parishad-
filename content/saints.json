@@ -1,0 +1,210 @@
+[
+  {
+    "slug": "dnyaneshwar",
+    "category": "sant",
+    "name": {
+      "mr": "संत ज्ञानेश्वर महाराज",
+      "en": "Sant Dnyaneshwar Maharaj"
+    },
+    "shortName": {
+      "mr": "संत ज्ञानेश्वर",
+      "en": "Sant Dnyaneshwar"
+    },
+    "intro": {
+      "mr": "ज्ञानेश्वरीचे रचनाकार.",
+      "en": "Author of the Dnyaneshwari."
+    },
+    "photo": "/images/saints/dnyaneshwar.jpg",
+    "birth": "TODO: वर्ष",
+    "birthplace": "TODO: ठिकाण",
+    "family": "TODO: माहिती",
+    "samadhi": "TODO: ठिकाण, वर्ष",
+    "biography": "TODO: संतांचे चरित्र येथे",
+    "familyBackground": "TODO: माहिती",
+    "spiritualJourney": "TODO: माहिती",
+    "contribution": "TODO: माहिती",
+    "samadhiInfo": "TODO: माहिती",
+    "teaching": "TODO: संतांची शिकवण येथे",
+    "reviewNote": "TODO: the design does not say which saints are 'संत', 'संत कवयित्री' or 'समकालीन संत'. Confirm the category of all eight."
+  },
+  {
+    "slug": "namdev",
+    "category": "sant",
+    "name": {
+      "mr": "संत नामदेव महाराज",
+      "en": "Sant Namdev Maharaj"
+    },
+    "shortName": {
+      "mr": "संत नामदेव",
+      "en": "Sant Namdev"
+    },
+    "intro": {
+      "mr": "कीर्तन परंपरेचे प्रसारक.",
+      "en": "Spread the kirtan tradition."
+    },
+    "photo": "/images/saints/namdev.jpg",
+    "birth": "TODO: वर्ष",
+    "birthplace": "TODO: ठिकाण",
+    "family": "TODO: माहिती",
+    "samadhi": "TODO: ठिकाण, वर्ष",
+    "biography": "TODO: संतांचे चरित्र येथे",
+    "familyBackground": "TODO: माहिती",
+    "spiritualJourney": "TODO: माहिती",
+    "contribution": "TODO: माहिती",
+    "samadhiInfo": "TODO: माहिती",
+    "teaching": "TODO: संतांची शिकवण येथे"
+  },
+  {
+    "slug": "eknath",
+    "category": "sant",
+    "name": {
+      "mr": "संत एकनाथ महाराज",
+      "en": "Sant Eknath Maharaj"
+    },
+    "shortName": {
+      "mr": "संत एकनाथ",
+      "en": "Sant Eknath"
+    },
+    "intro": {
+      "mr": "भागवतकार व भारुडकार.",
+      "en": "Author of the Bhagwat and of bharuds."
+    },
+    "photo": "/images/saints/eknath.jpg",
+    "birth": "TODO: वर्ष",
+    "birthplace": "TODO: ठिकाण",
+    "family": "TODO: माहिती",
+    "samadhi": "TODO: ठिकाण, वर्ष",
+    "biography": "TODO: संतांचे चरित्र येथे",
+    "familyBackground": "TODO: माहिती",
+    "spiritualJourney": "TODO: माहिती",
+    "contribution": "TODO: माहिती",
+    "samadhiInfo": "TODO: माहिती",
+    "teaching": "TODO: संतांची शिकवण येथे"
+  },
+  {
+    "slug": "tukaram",
+    "category": "sant",
+    "name": {
+      "mr": "संत तुकाराम महाराज",
+      "en": "Sant Tukaram Maharaj"
+    },
+    "shortName": {
+      "mr": "संत तुकाराम",
+      "en": "Sant Tukaram"
+    },
+    "intro": {
+      "mr": "गाथेचे अभंगकार.",
+      "en": "Poet of the abhangs of the Gatha."
+    },
+    "photo": "/images/saints/tukaram.jpg",
+    "birth": "TODO: वर्ष",
+    "birthplace": {
+      "mr": "देहू",
+      "en": "Dehu"
+    },
+    "family": "TODO: माहिती",
+    "samadhi": "TODO: ठिकाण, वर्ष",
+    "biography": "TODO: संतांचे चरित्र येथे",
+    "familyBackground": "TODO: माहिती",
+    "spiritualJourney": "TODO: माहिती",
+    "contribution": "TODO: माहिती",
+    "samadhiInfo": "TODO: माहिती",
+    "teaching": "TODO: संतांची शिकवण येथे"
+  },
+  {
+    "slug": "muktabai",
+    "category": "kavayitri",
+    "name": {
+      "mr": "संत मुक्ताबाई",
+      "en": "Sant Muktabai"
+    },
+    "shortName": {
+      "mr": "संत मुक्ताबाई",
+      "en": "Sant Muktabai"
+    },
+    "intro": "TODO: थोडक्यात ओळख",
+    "photo": "/images/saints/muktabai.jpg",
+    "birth": "TODO: वर्ष",
+    "birthplace": "TODO: ठिकाण",
+    "family": "TODO: माहिती",
+    "samadhi": "TODO: ठिकाण, वर्ष",
+    "biography": "TODO: संतांचे चरित्र येथे",
+    "familyBackground": "TODO: माहिती",
+    "spiritualJourney": "TODO: माहिती",
+    "contribution": "TODO: माहिती",
+    "samadhiInfo": "TODO: माहिती",
+    "teaching": "TODO: संतांची शिकवण येथे"
+  },
+  {
+    "slug": "janabai",
+    "category": "kavayitri",
+    "name": {
+      "mr": "संत जनाबाई",
+      "en": "Sant Janabai"
+    },
+    "shortName": {
+      "mr": "संत जनाबाई",
+      "en": "Sant Janabai"
+    },
+    "intro": "TODO: थोडक्यात ओळख",
+    "photo": "/images/saints/janabai.jpg",
+    "birth": "TODO: वर्ष",
+    "birthplace": "TODO: ठिकाण",
+    "family": "TODO: माहिती",
+    "samadhi": "TODO: ठिकाण, वर्ष",
+    "biography": "TODO: संतांचे चरित्र येथे",
+    "familyBackground": "TODO: माहिती",
+    "spiritualJourney": "TODO: माहिती",
+    "contribution": "TODO: माहिती",
+    "samadhiInfo": "TODO: माहिती",
+    "teaching": "TODO: संतांची शिकवण येथे"
+  },
+  {
+    "slug": "savata-mali",
+    "category": "samakalin",
+    "name": {
+      "mr": "संत सावता माळी",
+      "en": "Sant Savata Mali"
+    },
+    "shortName": {
+      "mr": "संत सावता माळी",
+      "en": "Sant Savata Mali"
+    },
+    "intro": "TODO: थोडक्यात ओळख",
+    "photo": "/images/saints/savata-mali.jpg",
+    "birth": "TODO: वर्ष",
+    "birthplace": "TODO: ठिकाण",
+    "family": "TODO: माहिती",
+    "samadhi": "TODO: ठिकाण, वर्ष",
+    "biography": "TODO: संतांचे चरित्र येथे",
+    "familyBackground": "TODO: माहिती",
+    "spiritualJourney": "TODO: माहिती",
+    "contribution": "TODO: माहिती",
+    "samadhiInfo": "TODO: माहिती",
+    "teaching": "TODO: संतांची शिकवण येथे"
+  },
+  {
+    "slug": "chokhamela",
+    "category": "samakalin",
+    "name": {
+      "mr": "संत चोखामेळा",
+      "en": "Sant Chokhamela"
+    },
+    "shortName": {
+      "mr": "संत चोखामेळा",
+      "en": "Sant Chokhamela"
+    },
+    "intro": "TODO: थोडक्यात ओळख",
+    "photo": "/images/saints/chokhamela.jpg",
+    "birth": "TODO: वर्ष",
+    "birthplace": "TODO: ठिकाण",
+    "family": "TODO: माहिती",
+    "samadhi": "TODO: ठिकाण, वर्ष",
+    "biography": "TODO: संतांचे चरित्र येथे",
+    "familyBackground": "TODO: माहिती",
+    "spiritualJourney": "TODO: माहिती",
+    "contribution": "TODO: माहिती",
+    "samadhiInfo": "TODO: माहिती",
+    "teaching": "TODO: संतांची शिकवण येथे"
+  }
+]

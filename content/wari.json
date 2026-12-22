@@ -1,0 +1,37 @@
+{
+  "palkhis": [
+    {
+      "id": "mauli",
+      "title": { "mr": "माऊलींची पालखी", "en": "Mauli’s Palkhi" },
+      "text": {
+        "mr": "संत ज्ञानेश्वर महाराज · आळंदी ते पंढरपूर",
+        "en": "Sant Dnyaneshwar Maharaj · Alandi to Pandharpur"
+      },
+      "photo": "/images/palkhi-mauli.jpg"
+    },
+    {
+      "id": "tukoba",
+      "title": { "mr": "तुकोबांची पालखी", "en": "Tukoba’s Palkhi" },
+      "text": {
+        "mr": "संत तुकाराम महाराज · देहू ते पंढरपूर",
+        "en": "Sant Tukaram Maharaj · Dehu to Pandharpur"
+      },
+      "photo": "/images/palkhi-tukoba.jpg"
+    }
+  ],
+  "kartiki": "TODO: कार्तिकी वारीची माहिती",
+  "dindi": "TODO: दिंड्यांची यादी, नोंदणी व संपर्क",
+  "route": {
+    "mauliStart": { "mr": "आळंदी", "en": "Alandi" },
+    "mauliHalt": "TODO: मुक्काम",
+    "tukobaStart": { "mr": "देहू", "en": "Dehu" },
+    "tukobaHalt": "TODO: मुक्काम",
+    "sharedHalt": "TODO: मुक्काम",
+    "end": { "mr": "पंढरपूर", "en": "Pandharpur" }
+  },
+  "media": [
+    { "id": "wari", "type": "photo", "src": "/images/dive-ghat.jpg", "caption": { "mr": "वारी", "en": "Wari" } },
+    { "id": "ringan", "type": "photo", "src": "/images/ringan.jpg", "caption": { "mr": "रिंगण", "en": "Ringan" } },
+    { "id": "video", "type": "video", "src": "https://www.youtube.com/watch?v=H07Jez5Yh70", "poster": "/images/talkari.jpg", "caption": { "mr": "रिंगण सोहळा (बीबीसी मराठी)", "en": "Ringan (BBC Marathi)" }, "reviewNote": "TODO: BBC video used for now. Replace with the sanstha's own, or confirm" }
+  ]
+}

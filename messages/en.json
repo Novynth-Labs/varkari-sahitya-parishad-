@@ -1,0 +1,228 @@
+{
+  "Common": {
+    "skipToContent": "Skip to main content",
+    "comingSoon": "Information coming soon",
+    "close": "Close",
+    "readMore": "Read more",
+    "photo": "Photo"
+  },
+  "Nav": {
+    "label": "Main menu",
+    "home": "Home",
+    "about": "About Us",
+    "history": "History",
+    "saints": "Saints",
+    "wari": "Wari & Palkhi",
+    "teachings": "Teachings",
+    "abhang": "Abhang",
+    "events": "Events",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "Header": {
+    "registration": "Reg. No. {number}",
+    "established": "Established {date}",
+    "logoAlt": "{name} – Home",
+    "menu": "Menu",
+    "search": "Search",
+    "searchTitle": "Search this website",
+    "language": "Language",
+    "searchPlaceholder": "Search saints or abhang…",
+    "searchEmpty": "Nothing found. Try another word."
+  },
+  "Footer": {
+    "pages": "Pages",
+    "about": "About Us",
+    "summits": "Sammelans",
+    "initiatives": "Initiatives",
+    "abhang": "Abhang",
+    "office": "Office",
+    "contact": "Contact",
+    "credits": "Photo credits",
+    "rights": "© {name} · All rights reserved"
+  },
+  "Breadcrumb": {
+    "label": "You are here",
+    "wari": "Wari & Palkhi"
+  },
+  "Pages": {
+    "home": {
+      "title": "Varkari Sahitya Parishad, Maharashtra",
+      "description": "Spreading the literature of the saints for equality, fellowship and social change, together with the Phadkari and Dindikari community."
+    },
+    "about": {
+      "title": "About Us",
+      "description": "About the Varkari Sahitya Parishad: its mission, vision, objectives and office bearers."
+    },
+    "history": {
+      "title": "History of the Varkari Sampradaya",
+      "description": "The origins of the Varkari Sampradaya, Pandharpur, and the journey of the Varkari Sahitya Parishad."
+    },
+    "saints": {
+      "title": "Varkari Saints",
+      "description": "The saints of the Varkari Sampradaya, their lives and their abhang."
+    },
+    "wari": {
+      "title": "Wari & Palkhi",
+      "description": "The Ashadhi and Kartiki Wari, the palkhis of Sant Dnyaneshwar and Sant Tukaram, the route and dindi information."
+    },
+    "teachings": {
+      "title": "Teachings & Philosophy",
+      "description": "Bhakti, Namasankirtan, Haripath and social equality: the teachings of the Varkari saints."
+    },
+    "abhang": {
+      "title": "Abhang",
+      "description": "Abhang of the Varkari saints, with meaning and commentary."
+    },
+    "events": {
+      "title": "Events & Activities",
+      "description": "Upcoming and past events, sammelans and initiatives of the Varkari Sahitya Parishad."
+    },
+    "gallery": {
+      "title": "Gallery",
+      "description": "Photos and videos of sammelans, the Wari, palkhis and festivals."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Office address, phone, email and contact form of the Varkari Sahitya Parishad."
+    }
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "body": "The page you are looking for may have moved, or the address may be wrong.",
+    "home": "Go to the home page"
+  },
+  "Home": {
+    "heroEyebrow": "All-India Marathi Santsahitya Sammelan",
+    "viewSummits": "See the sammelans",
+    "aboutUs": "About us",
+    "quote": "The wealth of our house is the jewels of words.\nWith words as our weapons we shall strive.",
+    "quoteBy": "Sant Tukaram Maharaj",
+    "aboutTitle": "A heritage of thought, a commitment to society",
+    "aboutHighlight": "The literature of the saints is not merely religious. It speaks out against social inequality, inequality between men and women, superstition and fraud.",
+    "learnMore": "Learn more",
+    "summitsEyebrow": "Sammelans",
+    "summitsTitle": "Thirteen sammelans, one movement",
+    "allSummits": "All sammelans",
+    "viewMoments": "See the photos",
+    "initiativesEyebrow": "Initiatives",
+    "initiativesTitle": "Our work for society",
+    "boardEyebrow": "Board of trustees",
+    "boardTitle": "Mentors and office bearers",
+    "fullBoard": "Full board of trustees and members",
+    "momentsTitle": "Moments",
+    "allPhotos": "See all photos"
+  },
+  "About": {
+    "introTitle": "Who we are",
+    "intro": "Scholars of the saints’ literature, pravachankars, kirtankars, Phadkaris and Dindikaris came together to found the Varkari Sahitya Parishad on {date}.",
+    "missionTitle": "Mission",
+    "missionText": "To build a society based on equality through the thought of the saints.",
+    "visionTitle": "Vision",
+    "visionText": "To bring the literature of the saints to the people and into schools and colleges.",
+    "objectivesTitle": "Objectives",
+    "objectivesText": "Equality, fellowship, freedom from addiction and an end to superstition.",
+    "committeeTitle": "Founders and committee",
+    "initiativesLabel": "Our initiatives",
+    "summits": "Santsahitya Sammelans"
+  },
+  "History": {
+    "originTitle": "Origins and background",
+    "pandharpurTitle": "Pandharpur",
+    "timelineTitle": "The journey of the Parishad"
+  },
+  "Saints": {
+    "searchLabel": "Search for a saint by name",
+    "searchPlaceholder": "Search for a saint…",
+    "filterLabel": "Groups of saints",
+    "all": "All",
+    "sant": "Saints",
+    "kavayitri": "Women poet-saints",
+    "samakalin": "Contemporary saints",
+    "empty": "No saints found.",
+    "photo": "Picture of the saint",
+    "factsTitle": "At a glance",
+    "birth": "Born",
+    "birthplace": "Birthplace",
+    "family": "Family",
+    "samadhi": "Samadhi",
+    "biography": "Life",
+    "familyBackground": "Family background",
+    "spiritualJourney": "Spiritual journey",
+    "contribution": "Contribution",
+    "samadhiInfo": "About the samadhi",
+    "famousAbhang": "Well-known abhang",
+    "fullAbhang": "Full abhang and meaning",
+    "teaching": "Teaching",
+    "previous": "Previous saint",
+    "next": "Next saint",
+    "navLabel": "Other saints",
+    "description": "The life, abhang and teaching of {name}."
+  },
+  "Wari": {
+    "filterLabel": "Wari topics",
+    "ashadhi": "Ashadhi Wari",
+    "kartiki": "Kartiki Wari",
+    "dindi": "Dindi information",
+    "palkhi": "Palkhi",
+    "routeTitle": "Route of the Wari",
+    "routeAlt": "The routes of the two palkhis, from Alandi and from Dehu, to Pandharpur",
+    "mediaTitle": "Photos and videos"
+  },
+  "Abhang": {
+    "searchLabel": "Search the abhang",
+    "searchPlaceholder": "Search the abhang…",
+    "bySaint": "By saint",
+    "all": "All abhang",
+    "meaning": "Meaning",
+    "empty": "There are no abhang here yet. They will be added soon.",
+    "play": "Listen",
+    "pause": "Pause",
+    "seek": "Position in the audio",
+    "audioError": "The audio did not start. Please try again."
+  },
+  "Events": {
+    "filterLabel": "Types of events",
+    "all": "All",
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "sammelan": "Sammelans",
+    "bhajan": "Bhajan and kirtan",
+    "dharmik": "Religious",
+    "samajik": "Social",
+    "upcomingTitle": "Upcoming events",
+    "pastTitle": "Past events",
+    "upcomingEmpty": "Details of upcoming events will follow soon.",
+    "pastEmpty": "There are no past events of this type.",
+    "sammelanTitle": "{number, selectordinal, one {#st} two {#nd} few {#rd} other {#th}} Santsahitya Sammelan"
+  },
+  "Gallery": {
+    "filterLabel": "Types of media",
+    "all": "All",
+    "photo": "Photos",
+    "video": "Videos",
+    "wari": "Wari",
+    "palkhi": "Palkhi",
+    "sammelan": "Sammelan",
+    "utsav": "Festivals",
+    "empty": "There is nothing of this type yet.",
+    "newTab": "opens in a new tab",
+    "creditsTitle": "Photo credits",
+    "creditsText": "These photos are from Wikimedia Commons. Some have been cropped or resized."
+  },
+  "Contact": {
+    "formTitle": "Send us a message",
+    "name": "Name",
+    "reply": "Phone / email",
+    "message": "Message",
+    "send": "Send message",
+    "sendHint": "This button opens your email app. Send the message from there.",
+    "opened": "If your email app did not open, write to {email}.",
+    "subject": "Message from the website – {name}",
+    "officeTitle": "Office",
+    "phone": "Phone",
+    "email": "Email",
+    "mapTitle": "Map of the office (Google Maps)",
+    "openMap": "Open in Google Maps"
+  }
+}

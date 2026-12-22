@@ -1,0 +1,38 @@
+[
+  {
+    "id": "upcoming-bhajan",
+    "title": "TODO: कार्यक्रमाचे नाव",
+    "date": "TODO: दिनांक",
+    "place": "TODO: ठिकाण · वेळ",
+    "category": "bhajan"
+  },
+  {
+    "id": "upcoming-dharmik",
+    "title": "TODO: कार्यक्रमाचे नाव",
+    "date": "TODO: दिनांक",
+    "place": "TODO: ठिकाण · वेळ",
+    "category": "dharmik"
+  },
+  {
+    "id": "upcoming-samajik",
+    "title": "TODO: कार्यक्रमाचे नाव",
+    "date": "TODO: दिनांक",
+    "place": "TODO: ठिकाण · वेळ",
+    "category": "samajik"
+  },
+  {
+    "id": "padadhikari-karyashala-2025",
+    "title": { "mr": "पदाधिकारी कार्यशाळा", "en": "Office bearers’ workshop" },
+    "date": "2025-11",
+    "place": { "mr": "नागपूर", "en": "Nagpur" },
+    "photo": "/images/vitthal.jpg"
+  },
+  {
+    "id": "aadhar-dindi-2025",
+    "title": { "mr": "आधार दिंडी, मराठवाडा", "en": "Aadhar Dindi, Marathwada" },
+    "date": "2025-10",
+    "category": "samajik",
+    "photo": "/images/varkari-walking.jpg",
+    "reviewNote": "TODO: the design gives October 2025 here but January 2016 in the history. Confirm they are two different dindis."
+  }
+]

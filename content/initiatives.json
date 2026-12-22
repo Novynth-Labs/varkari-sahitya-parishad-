@@ -1,0 +1,57 @@
+[
+  {
+    "id": "aadhar-dindi",
+    "icon": "support",
+    "title": { "mr": "ज्ञानोबा-तुकोबा आधार दिंडी", "en": "Dnyanoba-Tukoba Aadhar Dindi" },
+    "shortTitle": { "mr": "आधार दिंडी", "en": "Aadhar Dindi" },
+    "text": {
+      "mr": "दुष्काळग्रस्त शेतकऱ्यांच्या आत्महत्या रोखण्यासाठी मराठवाड्यातील जिल्ह्यांमध्ये काढलेली दिंडी.",
+      "en": "A dindi through the districts of Marathwada to help prevent suicides among drought-hit farmers."
+    }
+  },
+  {
+    "id": "jhadu-santanche-marg",
+    "icon": "broom",
+    "title": { "mr": "झाडू संतांचे मार्ग", "en": "Jhadu Santanche Marg" },
+    "text": {
+      "mr": "श्रीक्षेत्र पंढरपूर येथे २०१५ पासून राबवले जाणारे स्वच्छता अभियान.",
+      "en": "“Let us sweep the paths of the saints”: a cleanliness drive held in Pandharpur since 2015."
+    }
+  },
+  {
+    "id": "swachhatecha-mahajagar",
+    "icon": "water",
+    "title": { "mr": "स्वच्छतेचा महाजागर", "en": "Swachhatecha Mahajagar" },
+    "text": {
+      "mr": "पाणीपुरवठा व स्वच्छता विभागासोबत जिल्हावार बैठका व जनजागृती.",
+      "en": "District meetings and public awareness on cleanliness, with the Water Supply and Sanitation Department."
+    }
+  },
+  {
+    "id": "mahila-haripath-mandal",
+    "icon": "book",
+    "title": { "mr": "महिला हरिपाठ मंडळ", "en": "Women’s Haripath Mandal" },
+    "text": {
+      "mr": "संत मुक्ताई-जनाई महिला हरिपाठ मंडळ महाराष्ट्रातील ३६ जिल्ह्यांत सुरू.",
+      "en": "The Sant Muktai-Janai Women’s Haripath Mandal is active in all 36 districts of Maharashtra."
+    }
+  },
+  {
+    "id": "phadkari-gadi",
+    "icon": "car",
+    "title": { "mr": "फडकरी बांधवास गाडी", "en": "A vehicle for a Phadkari" },
+    "text": {
+      "mr": "संतसाहित्य संमेलनात दरवर्षी एका फडकरी बांधवास चारचाकी गाडी प्रदान.",
+      "en": "Each year the Santsahitya Sammelan presents a four-wheeler to one member of the Phadkari community."
+    }
+  },
+  {
+    "id": "dindi-mandhan",
+    "icon": "money",
+    "title": { "mr": "दिंड्यांना मानधन", "en": "Honorarium for dindis" },
+    "text": {
+      "mr": "पंढरपूर वारीसाठी येणाऱ्या सर्व दिंड्यांना प्रत्येकी ₹२०,००० मानधनाचा निर्णय.",
+      "en": "The decision to give every dindi coming for the Pandharpur Wari an honorarium of ₹20,000."
+    }
+  }
+]

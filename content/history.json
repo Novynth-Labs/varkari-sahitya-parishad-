@@ -1,0 +1,29 @@
+{
+  "origin": "TODO: वारकरी संप्रदायाचा उगम व ऐतिहासिक पार्श्वभूमी येथे",
+  "pandharpur": "TODO: पंढरपूरचा इतिहास · आषाढी व कार्तिकी वारीचा इतिहास",
+  "timeline": [
+    {
+      "date": "2011-11-11",
+      "event": { "mr": "वारकरी साहित्य परिषदेची स्थापना", "en": "The Varkari Sahitya Parishad is founded" }
+    },
+    {
+      "date": "2012-02",
+      "event": { "mr": "पहिले संतसाहित्य संमेलन, नाशिक", "en": "First Santsahitya Sammelan, Nashik" }
+    },
+    {
+      "date": "2015",
+      "event": {
+        "mr": "पंढरपुरात ‘झाडू संतांचे मार्ग’ अभियानास सुरुवात",
+        "en": "The ‘Jhadu Santanche Marg’ cleanliness drive begins in Pandharpur"
+      }
+    },
+    {
+      "date": "2016-01",
+      "event": { "mr": "मराठवाड्यात ज्ञानोबा-तुकोबा आधार दिंडी", "en": "Dnyanoba-Tukoba Aadhar Dindi in Marathwada" }
+    },
+    {
+      "date": "2025",
+      "event": { "mr": "तेरावे संमेलन, शिर्डी", "en": "Thirteenth Sammelan, Shirdi" }
+    }
+  ]
+}

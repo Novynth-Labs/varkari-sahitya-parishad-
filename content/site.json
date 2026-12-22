@@ -1,0 +1,42 @@
+{
+  "name": {
+    "mr": "वारकरी साहित्य परिषद, महाराष्ट्र",
+    "en": "Varkari Sahitya Parishad, Maharashtra"
+  },
+  "shortName": {
+    "mr": "वारकरी साहित्य परिषद",
+    "en": "Varkari Sahitya Parishad"
+  },
+  "logo": {
+    "src": "/logo-badge.png",
+    "reviewNote": "TODO: have someone who reads Marathi check the lettering of the name in the logo, especially the क of वारकरी and the ष of परिषद. public/logo-badge.png and src/app/icon.png are the logo fitted into a circle"
+  },
+  "registrationNumber": "MAHA/1935/2018/F-38029/P",
+  "establishedOn": "2011-11-11",
+  "address": {
+    "mr": "विठ्ठल पाटील पॉलिटेक्निक, इनाम धामणी, ता. मिरज, जि. सांगली – ४१६\u00a0४१६",
+    "en": "Vitthal Patil Polytechnic, Inam Dhamni, Tal. Miraj, Dist. Sangli – 416\u00a0416"
+  },
+  "phones": [
+    {
+      "number": "9225813683",
+      "reviewNote": "TODO: confirm with the sanstha, together with the two numbers below."
+    },
+    {
+      "number": "9225813685",
+      "reviewNote": "TODO: confirm with the sanstha. The brochure prints only '/85'."
+    },
+    {
+      "number": "9225813688",
+      "reviewNote": "TODO: confirm with the sanstha. The brochure prints only '/88'."
+    }
+  ],
+  "email": "varkarisahityaparishad@gmail.com",
+  "website": "www.varkarisahityaparishad.com",
+  "whatsapp": "TODO: WhatsApp number",
+  "social": {
+    "facebook": "TODO: Facebook page URL",
+    "youtube": "TODO: YouTube channel URL",
+    "instagram": "TODO: Instagram profile URL"
+  }
+}

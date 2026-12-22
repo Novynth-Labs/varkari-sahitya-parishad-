@@ -1,0 +1,15 @@
+{
+  "stats": [
+    { "value": 13, "label": { "mr": "अखिल भारतीय संमेलने", "en": "All-India sammelans" } },
+    { "value": 36, "label": { "mr": "जिल्ह्यांत हरिपाठ मंडळे", "en": "districts with Haripath groups" } },
+    { "value": 350, "label": { "mr": "तालुक्यांत उपक्रम", "en": "talukas with activities" } },
+    { "value": 2011, "label": { "mr": "स्थापना वर्ष", "en": "year of founding" } }
+  ],
+  "moments": [
+    { "src": "/images/palkhi-crowd.jpg", "alt": { "mr": "संतसाहित्य संमेलन", "en": "Santsahitya Sammelan" } },
+    { "src": "/images/dindi.jpg", "alt": { "mr": "दिंडी सोहळा", "en": "Dindi procession" } },
+    { "src": "/images/devotion.jpg", "alt": { "mr": "पसायदान", "en": "Pasaydan" } },
+    { "src": "/images/rangoli.jpg", "alt": { "mr": "झाडू संतांचे मार्ग", "en": "Jhadu Santanche Marg" } },
+    { "src": "/images/varkari-walking.jpg", "alt": { "mr": "आधार दिंडी", "en": "Aadhar Dindi" } }
+  ]
+}

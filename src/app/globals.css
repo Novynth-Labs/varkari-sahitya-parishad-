@@ -1,0 +1,146 @@
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
+
+@layer base {
+  :root {
+    --focus-color: theme(colors.crimson.deep);
+  }
+
+  html {
+    background-color: theme(colors.parchment.DEFAULT);
+    color: theme(colors.ink);
+    font-family: theme(fontFamily.body);
+    line-height: 1.6;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  /*
+   * On large monitors and TVs the whole design grows with the screen: 20px
+   * text at 2560px, 28px at 3840px. Sizes in components are in rem for this.
+   */
+  @media (min-width: 1920px) {
+    html {
+      font-size: max(100%, 0.6vw + 4.5px);
+    }
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: theme(fontFamily.heading);
+    /* Rozha One has one weight. Without this, browsers fake a bold. */
+    font-weight: 400;
+    text-wrap: balance;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--focus-color);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* Stop the page behind an open menu or search dialog from scrolling. */
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* 1112px of content at 1280px, as drawn. Grows to 77.5rem on wider screens. */
+@utility page-container {
+  --gutter: clamp(20px, 6.5625vw, 84px);
+  width: min(100% - 2 * var(--gutter), 77.5rem);
+  margin-inline: auto;
+}
+
+/* Put on every dark or red surface so the focus ring stays visible. */
+@utility surface-dark {
+  --focus-color: theme(colors.parchment.card);
+}
+
+/* Dialogs fade in. The mobile menu also slides from the left. */
+@utility dialog-motion {
+  opacity: 0;
+  transform: var(--dialog-from, none);
+  transition:
+    opacity 200ms ease,
+    transform 200ms ease,
+    overlay 200ms allow-discrete,
+    display 200ms allow-discrete;
+
+  &::backdrop {
+    background-color: color-mix(
+      in srgb,
+      theme(colors.crimson.night) 70%,
+      transparent
+    );
+  }
+
+  &[open] {
+    opacity: 1;
+    transform: none;
+
+    @starting-style {
+      opacity: 0;
+      transform: var(--dialog-from, none);
+    }
+  }
+}
+
+/* Progress bar of the abhang player. --played is set by AudioPlayer. */
+@utility audio-range {
+  appearance: none;
+  flex: 1;
+  /* Browsers give sliders a fixed width, too wide for small phones. */
+  width: 0;
+  height: 24px;
+  background: linear-gradient(
+      to right,
+      theme(colors.crimson.DEFAULT) var(--played, 0%),
+      theme(colors.tan.deep) var(--played, 0%)
+    )
+    center / 100% 7px no-repeat;
+  border-radius: 4px;
+
+  &:not(:disabled) {
+    cursor: pointer;
+  }
+
+  &::-webkit-slider-thumb {
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: theme(colors.crimson.DEFAULT);
+  }
+
+  &::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border: 0;
+    border-radius: 50%;
+    background: theme(colors.crimson.DEFAULT);
+  }
+
+  &:disabled::-webkit-slider-thumb {
+    visibility: hidden;
+  }
+
+  &:disabled::-moz-range-thumb {
+    visibility: hidden;
+  }
+}

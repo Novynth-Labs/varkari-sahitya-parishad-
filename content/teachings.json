@@ -1,0 +1,42 @@
+{
+  "topics": [
+    { "id": "tattve", "icon": "scroll", "title": { "mr": "वारकरी तत्त्वे", "en": "Varkari principles" }, "text": "TODO: थोडक्यात" },
+    {
+      "id": "bhakti",
+      "icon": "heart",
+      "title": { "mr": "भक्ती", "en": "Bhakti" },
+      "text": { "mr": "विठ्ठलावर निस्सीम प्रेम.", "en": "Boundless love for Vitthal." }
+    },
+    {
+      "id": "namasankirtan",
+      "icon": "music",
+      "title": { "mr": "नामसंकीर्तन", "en": "Namasankirtan" },
+      "text": { "mr": "नामाचा गजर हीच साधना.", "en": "Chanting the Name is itself the practice." }
+    },
+    {
+      "id": "haripath",
+      "icon": "book",
+      "title": { "mr": "हरिपाठ", "en": "Haripath" },
+      "text": { "mr": "रोजचा नित्यपाठ.", "en": "The daily recitation." }
+    },
+    {
+      "id": "samata",
+      "icon": "scales",
+      "title": { "mr": "सामाजिक समता", "en": "Social equality" },
+      "text": { "mr": "कुळ-जाती-वर्णाचा भेद नाही.", "en": "No distinction of family, caste or varna." }
+    },
+    {
+      "id": "parampara",
+      "icon": "lamp",
+      "title": { "mr": "आध्यात्मिक परंपरा", "en": "Spiritual tradition" },
+      "text": "TODO: थोडक्यात",
+      "reviewNote": "TODO: the design spells this 'अध्यात्मिक'. Confirm the corrected spelling."
+    },
+    { "id": "sadhana", "icon": "sunrise", "title": { "mr": "दैनंदिन साधना", "en": "Daily practice" }, "text": "TODO: थोडक्यात" }
+  ],
+  "quote": {
+    "line": { "mr": "आपणा सारिखे करिती तात्काळ", "en": "They make others like themselves at once" },
+    "text": { "mr": "संतांची आचरणातून शिकवण.", "en": "The saints teach by the way they live." },
+    "reviewNote": "TODO: the design says 'संतांचा आचरणातून शिकवण'. Confirm the corrected 'संतांची'."
+  }
+}

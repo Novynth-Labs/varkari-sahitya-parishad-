@@ -1,0 +1,15 @@
+{
+  "hero": {
+    "src": "/images/vitthal-rukmini-pandharpur.jpg",
+    "alt": { "mr": "पंढरपूरच्या मंदिरातील श्री विठ्ठल आणि रुक्मिणी यांच्या मूर्ती", "en": "The murtis of Shri Vitthal and Rukmini in the Pandharpur temple" },
+    "reviewNote": "TODO: picture given for the home page banner. Its source and rights holder are not known. Confirm that the site may use it, and add a credit if one is needed"
+  },
+  "about": {
+    "src": "/images/varkari-veena.jpg",
+    "alt": { "mr": "पालखी सोहळ्यात वीणा घेतलेले वारकरी", "en": "A Varkari carrying a veena in the palkhi procession" }
+  },
+  "history": {
+    "src": "/images/changdev-dnyaneshwar.jpg",
+    "alt": { "mr": "चालत्या भिंतीवरील संत ज्ञानेश्वर व भावंडे आणि वाघावरील चांगदेव यांची भेट, सुमारे इ.स. १८०० चे चित्र", "en": "Sant Dnyaneshwar and his siblings on the moving wall meet Changdev on his tiger, in a painting from about 1800" }
+  }
+}
