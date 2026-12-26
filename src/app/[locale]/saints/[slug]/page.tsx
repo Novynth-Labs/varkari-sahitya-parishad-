@@ -197,6 +197,7 @@ function SaintDetails({
             {previous && (
               <Link
                 href={`${pagePaths.saints}/${previous.slug}`}
+                prefetch={true}
                 className={chipClass}
               >
                 <LuArrowLeft aria-hidden className="size-4" />
@@ -207,6 +208,7 @@ function SaintDetails({
             {next && (
               <Link
                 href={`${pagePaths.saints}/${next.slug}`}
+                prefetch={true}
                 className={`ml-auto ${chipClass}`}
               >
                 {t("next")}

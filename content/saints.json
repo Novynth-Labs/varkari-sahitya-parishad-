@@ -15,16 +15,46 @@
       "en": "Author of the Dnyaneshwari."
     },
     "photo": "/images/saints/dnyaneshwar.jpg",
-    "birth": "TODO: वर्ष",
-    "birthplace": "TODO: ठिकाण",
-    "family": "TODO: माहिती",
-    "samadhi": "TODO: ठिकाण, वर्ष",
-    "biography": "TODO: संतांचे चरित्र येथे",
-    "familyBackground": "TODO: माहिती",
-    "spiritualJourney": "TODO: माहिती",
-    "contribution": "TODO: माहिती",
-    "samadhiInfo": "TODO: माहिती",
-    "teaching": "TODO: संतांची शिकवण येथे",
+    "birth": {
+      "mr": "इ.स. १२७५ (श्रावण वद्य अष्टमी)",
+      "en": "1275 CE (Shravan Vadya Ashtami)"
+    },
+    "birthplace": {
+      "mr": "आपेगाव, पैठण जवळ",
+      "en": "Apegaon, near Paithan"
+    },
+    "family": {
+      "mr": "वडील विठ्ठलपंत, आई रुक्मिणीबाई; भावंडे निवृत्तीनाथ, सोपानदेव व मुक्ताबाई",
+      "en": "Father Vitthalpant, mother Rukminibai; siblings Nivruttinath, Sopandev, and Muktabai"
+    },
+    "samadhi": {
+      "mr": "आळंदी, इ.स. १२९६ (कार्तिक वद्य त्रयोदशी)",
+      "en": "Alandi, 1296 CE (Kartik Vadya Trayodashi)"
+    },
+    "biography": {
+      "mr": "संत ज्ञानेश्वर महाराज हे वारकरी संप्रदायाचे आद्य प्रवर्तक आणि तत्त्वज्ञ संत मानले जातात. वयाच्या अवघ्या पंधराव्या वर्षी त्यांनी नेवासे येथे श्रीमद्भगवद्गीतेवर 'भावार्थदीपिका' अर्थात 'ज्ञानेश्वरी' ही प्राकृत मराठीतील टीका रचली. संस्कृत भाषेपुरते मर्यादित असलेले अद्वैत वेदांत ज्ञान त्यांनी सर्वसामान्य जनतेपर्यंत सोप्या मराठीत पोहोचवले.",
+      "en": "Sant Dnyaneshwar Maharaj is revered as the foundational philosopher-saint of the Warkari tradition. At just fifteen years of age in Nevasa, he composed the 'Bhavarthadipika', popularly known as the 'Dnyaneshwari', a Marathi commentary on the Bhagavad Gita that brought Advaita Vedanta wisdom from Sanskrit to ordinary people."
+    },
+    "familyBackground": {
+      "mr": "पैठणजवळील आपेगाव येथील कुलकर्णी घराण्यात त्यांचा जन्म झाला. संन्यासाश्रमानंतर पुन्हा गृहस्थाश्रम स्वीकारल्यामुळे त्यांच्या कुटुंबाला तत्कालीन समाजाकडून बहिष्कार व अनेक कष्ट सोसावे लागले; मात्र पैठणच्या धर्मसभेने त्यांच्या अलौकिक ज्ञानाची प्रचिती घेऊन त्यांना शुद्धिपत्र दिले.",
+      "en": "Born into a Kulkarni family at Apegaon near Paithan, his parents faced severe social ostracism after his father returned from renunciation to householder life. Later, the learned assembly at Paithan recognized the siblings' spiritual stature and granted them formal acceptance."
+    },
+    "spiritualJourney": {
+      "mr": "त्यांचे ज्येष्ठ बंधू संत निवृत्तीनाथ हे त्यांचे सद्गुरू होते. नाथ संप्रदायाची योगसाधना आणि भागवत धर्माची भक्ती यांचा अपूर्व संगम त्यांच्या साधनेत दिसतो. चांगदेवांसारख्या हठयोग्याचा अहंकार त्यांनी अद्वैत बोधाने दूर केला आणि 'चांगदेव पासष्टी' हा ग्रंथ रचला.",
+      "en": "His elder brother Sant Nivruttinath was his spiritual guru. His path uniquely united the yogic discipline of the Nath tradition with the loving devotion of Bhagwat Dharma. He dispelled the pride of yogi Changdev and composed the philosophical work 'Changdev Pasashti'."
+    },
+    "contribution": {
+      "mr": "'ज्ञानेश्वरी', 'अमृतानुभव', 'चांगदेव पासष्टी', 'हरिपाठाचे अभंग' आणि 'पसायदान' ही त्यांची अजरामर वाङ्मयीन देणगी आहे. 'माझा मराठाचि बोलु कौतुके, परि अमृतातेही पैजा जिंके' या शब्दांत त्यांनी मराठी भाषेचा गौरव केला आणि वारकरी संप्रदायाचा पाया भक्कम केला.",
+      "en": "His enduring literary legacy includes the 'Dnyaneshwari', 'Amrutanubhav', 'Changdev Pasashti', 'Haripath', and the universal prayer 'Pasaydan'. He elevated Marathi as a vehicle for profound philosophy and laid the firm foundation of the Warkari movement."
+    },
+    "samadhiInfo": {
+      "mr": "अवतारकार्य पूर्ण झाल्यानंतर वयाच्या अवघ्या एकविसाव्या वर्षी, इ.स. १२९६ मध्ये कार्तिक वद्य त्रयोदशीला आळंदी येथे इंद्रायणी नदीच्या तीरावर सिद्धेश्वर मंदिराजवळ त्यांनी संजीवन समाधी घेतली. आजही कार्तिकी वारीच्या वेळी लाखो वारकरी आळंदीत येतात.",
+      "en": "Having fulfilled his life's mission at just twenty-one, he entered Sanjeevan Samadhi in 1296 CE on Kartik Vadya Trayodashi beside the Indrayani river at Alandi. Every year during Kartiki Wari, lakhs of pilgrims gather at Alandi."
+    },
+    "teaching": {
+      "mr": "सर्व भूतांमध्ये ईश्वर पाहणे, विश्वकल्याणाची प्रार्थना करणे आणि भक्तीच्या मार्गाने समता प्रस्थापित करणे ही त्यांची प्रमुख शिकवण आहे. पसायदानात त्यांनी संपूर्ण विश्वासाठी मांगल्य आणि शांती मागितली.",
+      "en": "His core teaching is seeing the Divine in all beings, cultivating universal compassion, and realizing equality through devotion. In the Pasaydan, he prayed for the welfare and peace of the entire universe."
+    },
     "reviewNote": "TODO: the design does not say which saints are 'संत', 'संत कवयित्री' or 'समकालीन संत'. Confirm the category of all eight."
   },
   {
@@ -43,16 +73,46 @@
       "en": "Spread the kirtan tradition."
     },
     "photo": "/images/saints/namdev.jpg",
-    "birth": "TODO: वर्ष",
-    "birthplace": "TODO: ठिकाण",
-    "family": "TODO: माहिती",
-    "samadhi": "TODO: ठिकाण, वर्ष",
-    "biography": "TODO: संतांचे चरित्र येथे",
-    "familyBackground": "TODO: माहिती",
-    "spiritualJourney": "TODO: माहिती",
-    "contribution": "TODO: माहिती",
-    "samadhiInfo": "TODO: माहिती",
-    "teaching": "TODO: संतांची शिकवण येथे"
+    "birth": {
+      "mr": "इ.स. १२७० (कार्तिक शुद्ध एकादशी)",
+      "en": "1270 CE (Kartik Shuddha Ekadashi)"
+    },
+    "birthplace": {
+      "mr": "नरसी बामणी, जि. हिंगोली",
+      "en": "Narsi Bamani, Dist. Hingoli"
+    },
+    "family": {
+      "mr": "वडील दामाशेटी, आई गोणाई; पत्नी राजाई; गुरु विसोबा खेचर",
+      "en": "Father Damasheti, mother Gonai; wife Rajai; guru Visoba Khechar"
+    },
+    "samadhi": {
+      "mr": "पंढरपूर (नामदेव पायरी), इ.स. १३५०",
+      "en": "Pandharpur (Namdev Payari), 1350 CE"
+    },
+    "biography": {
+      "mr": "संत नामदेव महाराज हे वारकरी कीर्तन परंपरेचे आद्य प्रवर्तक आणि भागवत धर्माचे थोर प्रचारक होते. शिंपी घराण्यात जन्मलेले नामदेव बालपणापासूनच विठ्ठलभक्तीत तल्लीन होते. संत ज्ञानेश्वरांच्या सहवासात त्यांनी संपूर्ण भारतभर भ्रमण करून भक्तीचा आणि समतेचा संदेश पोहोचवला.",
+      "en": "Sant Namdev Maharaj was a pioneer of the Warkari kirtan tradition and a great propagator of Bhagwat Dharma. Born into a tailor's family, he was immersed in devotion to Vitthal from childhood and traveled across India spreading the message of devotion and equality."
+    },
+    "familyBackground": {
+      "mr": "त्यांचे वडील दामाशेटी व आई गोणाई हे निस्सीम विठ्ठलभक्त होते. त्यांचा मोठा संयुक्त परिवार होता आणि संत जनाबाई या त्यांच्या कुटुंबातच राहून विठ्ठलसेवा व भक्ती करत होत्या.",
+      "en": "His father Damasheti and mother Gonai were ardent devotees of Vitthal. His large joint household was deeply devotional, and Sant Janabai lived with his family as a devoted member of the household."
+    },
+    "spiritualJourney": {
+      "mr": "सुरुवातीला सगुण विठ्ठलाच्या भक्तीत रमणारे नामदेव संत ज्ञानेश्वरांच्या सूचनेवरून औंढा नागनाथ येथे संत विसोबा खेचर यांच्याकडे गेले. विसोबा खेचरांनी त्यांना ईश्वराच्या सर्वव्यापकतेचा बोध दिला आणि त्यांची भक्ती अद्वैतानुभवाने परिपूर्ण झाली.",
+      "en": "Initially devoted exclusively to the personal form of Vitthal, Namdev was guided by Sant Dnyaneshwar to seek Sant Visoba Khechar at Aundha Nagnath, who revealed to him the all-pervasive nature of the Divine."
+    },
+    "contribution": {
+      "mr": "'नाचू कीर्तनाचे रंगी, ज्ञानदीप लावू जगी' या प्रतिज्ञेनुसार त्यांनी कीर्तन संस्थेचा प्रसार केला. मराठीत हजारो अभंग रचण्यासोबतच त्यांनी उत्तर भारतात व पंजाबमध्ये (घुमान येथे) प्रवास करून हिंदी व पंजाबीत पदे रचली. त्यांच्या ६१ पदांचा समावेश 'श्री गुरू ग्रंथ साहिब' मध्ये आहे.",
+      "en": "Fulfilling his vow to spread wisdom through kirtan, he popularized devotional singing across Maharashtra and northern India, especially Punjab (Ghuman). Sixty-one of his devotional compositions are enshrined in the Sikh scripture 'Guru Granth Sahib'."
+    },
+    "samadhiInfo": {
+      "mr": "इ.स. १३५० मध्ये आषाढ वद्य त्रयोदशीला पंढरपूर येथील विठ्ठल मंदिराच्या महाद्वारासमोर त्यांनी सपरिवार समाधी घेतली. आजही सर्व वारकरी 'नामदेव पायरी'चे दर्शन घेऊनच मंदिरात प्रवेश करतात.",
+      "en": "In 1350 CE on Ashadh Vadya Trayodashi, he attained samadhi along with his family at the main entrance of the Vitthal temple in Pandharpur. Even today, pilgrims bow at the 'Namdev Payari' before entering the temple."
+    },
+    "teaching": {
+      "mr": "जातपात, उच्चनीच भेदभाव न मानता केवळ शुद्ध नामस्मरणाने आणि प्रेमाने ईश्वरप्राप्ती होते, ही संत नामदेवांची शिकवण आहे. सर्वत्र ईश्वर भरलेला आहे ही जाणीव त्यांनी कीर्तनातून दिली.",
+      "en": "Sant Namdev taught that God is realized not through caste or ritual status, but through pure devotion, love, and remembrance of the Divine Name, seeing the Lord present everywhere."
+    }
   },
   {
     "slug": "eknath",
@@ -70,16 +130,46 @@
       "en": "Author of the Bhagwat and of bharuds."
     },
     "photo": "/images/saints/eknath.jpg",
-    "birth": "TODO: वर्ष",
-    "birthplace": "TODO: ठिकाण",
-    "family": "TODO: माहिती",
-    "samadhi": "TODO: ठिकाण, वर्ष",
-    "biography": "TODO: संतांचे चरित्र येथे",
-    "familyBackground": "TODO: माहिती",
-    "spiritualJourney": "TODO: माहिती",
-    "contribution": "TODO: माहिती",
-    "samadhiInfo": "TODO: माहिती",
-    "teaching": "TODO: संतांची शिकवण येथे"
+    "birth": {
+      "mr": "इ.स. १५३३",
+      "en": "1533 CE"
+    },
+    "birthplace": {
+      "mr": "पैठण, जि. छत्रपती संभाजीनगर",
+      "en": "Paithan, Dist. Chhatrapati Sambhajinagar"
+    },
+    "family": {
+      "mr": "वडील सूर्यनारायण, आई रुक्मिणी; आजोबा भानुदास; पत्नी गिरिजाबाई; पुत्र हरिपंडित",
+      "en": "Father Suryanarayan, mother Rukmini; grandfather Bhanudas; wife Girijabai; son Haripandit"
+    },
+    "samadhi": {
+      "mr": "पैठण (गोदावरी तीर), इ.स. १५९९",
+      "en": "Paithan (banks of the Godavari), 1599 CE"
+    },
+    "biography": {
+      "mr": "संत एकनाथ महाराज हे सोळाव्या शतकातील वारकरी संप्रदायाचे प्रमुख आधारस्तंभ होते. प्रपंच आणि परमार्थ यांचा आदर्श समन्वय साधत त्यांनी समाजातील उपेक्षित घटकांना जवळ केले. ज्ञानेश्वरांनंतर सुमारे अडीचशे वर्षांनी त्यांनी भागवत धर्माची परंपरा नव्या तेजाने पुनरुज्जीवित केली.",
+      "en": "Sant Eknath Maharaj was a major pillar of the 16th-century Warkari movement. Balancing household responsibilities with supreme spirituality, he embraced marginalized communities and revitalized the Bhagwat Dharma tradition."
+    },
+    "familyBackground": {
+      "mr": "पैठण येथील संत भानुदास महाराजांच्या कुळात त्यांचा जन्म झाला. बालपणीच आई-वडिलांचे छत्र हरपल्याने त्यांचा सांभाळ आजोबा चक्रपाणी यांनी केला. त्यांच्या पत्नी गिरिजाबाई यांनी त्यांच्या सेवाभावी जीवनात सदैव साथ दिली.",
+      "en": "Born in Paithan into the lineage of Sant Bhanudas, he lost his parents early and was raised by his grandfather Chakrapani. His wife Girijabai stood beside him throughout his life of service and devotion."
+    },
+    "spiritualJourney": {
+      "mr": "वयाच्या बाराव्या वर्षी ते देवगड येथे जनार्दन स्वामींकडे गेले आणि सहा वर्षे निष्ठेने गुरुसेवा केली. जनार्दन स्वामींच्या कृपेने त्यांना दत्तात्रेयांचा अनुग्रह प्राप्त झाला आणि पुढे गुरुआज्ञेने ते पैठणला परतले.",
+      "en": "At age twelve, he went to Devgad to serve his guru Janardan Swami for six years. Blessed through his guru's grace, he returned to Paithan to live as an ideal householder-saint."
+    },
+    "contribution": {
+      "mr": "त्यांनी 'एकनाथी भागवत', 'भावार्थ रामायण', 'रुक्मिणी स्वयंवर' हे महाग्रंथ आणि शेकडो अभंग, गवळणी व भारुडे रचली. तसेच आळंदी येथे जाऊन त्यांनी 'ज्ञानेश्वरी'ची शुद्ध प्रत तयार करून तिचे संपादन केले.",
+      "en": "He authored monumental works such as 'Eknathi Bhagwat', 'Bhavartha Ramayana', and 'Rukmini Swayamvar', along with hundreds of abhangs and folk-allegories called 'bharuds'. He also restored and edited the authentic text of the 'Dnyaneshwari'."
+    },
+    "samadhiInfo": {
+      "mr": "इ.स. १५९९ मध्ये फाल्गुन वद्य षष्ठीला पैठण येथे गोदावरी नदीच्या तीरावर त्यांनी जलसमाधी घेतली. आजही हा दिवस 'नाथषष्ठी' म्हणून मोठ्या भक्तिभावाने साजरा केला जातो.",
+      "en": "In 1599 CE on Phalgun Vadya Shashthi, he took jalsamadhi in the Godavari river at Paithan. The day is still observed with deep devotion as 'Nath Shashthi'."
+    },
+    "teaching": {
+      "mr": "संयम, क्षमाशीलता, भूतदया आणि सर्व मानवांप्रती समभाव ही संत एकनाथांची शिकवण होती. संसार सोडून नव्हे तर संसारात राहूनही परमार्थ साधता येतो, हे त्यांनी स्वतःच्या आचरणातून दाखवून दिले.",
+      "en": "His life exemplified patience, forgiveness, compassion for all creatures, and social equality. He demonstrated through his own conduct that spiritual realization is possible while fulfilling household duties."
+    }
   },
   {
     "slug": "tukaram",
@@ -97,19 +187,46 @@
       "en": "Poet of the abhangs of the Gatha."
     },
     "photo": "/images/saints/tukaram.jpg",
-    "birth": "TODO: वर्ष",
-    "birthplace": {
-      "mr": "देहू",
-      "en": "Dehu"
+    "birth": {
+      "mr": "इ.स. १६०८",
+      "en": "1608 CE"
     },
-    "family": "TODO: माहिती",
-    "samadhi": "TODO: ठिकाण, वर्ष",
-    "biography": "TODO: संतांचे चरित्र येथे",
-    "familyBackground": "TODO: माहिती",
-    "spiritualJourney": "TODO: माहिती",
-    "contribution": "TODO: माहिती",
-    "samadhiInfo": "TODO: माहिती",
-    "teaching": "TODO: संतांची शिकवण येथे"
+    "birthplace": {
+      "mr": "देहू, जि. पुणे",
+      "en": "Dehu, Dist. Pune"
+    },
+    "family": {
+      "mr": "वडील बोल्होबा, आई कनकाई; पत्नी आवली (जिजाबाई); बंधू सावजी व कान्होबा",
+      "en": "Father Bolhoba, mother Kankai; wife Avali (Jijabai); brothers Savaji and Kanhoba"
+    },
+    "samadhi": {
+      "mr": "देहू, इ.स. १६५० (फाल्गुन वद्य द्वितीया)",
+      "en": "Dehu, 1650 CE (Phalgun Vadya Dwitiya)"
+    },
+    "biography": {
+      "mr": "संत तुकाराम महाराज हे वारकरी संप्रदायाच्या मंदिराला कळस चढवणारे संत कवी म्हणून ओळखले जातात. देहू येथे जन्मलेल्या तुकोबांनी भीषण दुष्काळात आपली सर्व संपत्ती व कर्जखते गरिबांसाठी इंद्रायणी नदीत सोडून दिली आणि आध्यात्मिक सत्याचा मार्ग स्वीकारला.",
+      "en": "Sant Tukaram Maharaj is celebrated as the pinnacle of the Warkari saint-poet tradition. Born in Dehu, he forgave all debts of the poor by immersing his ledger books in the Indrayani river during a severe famine and dedicated himself to spiritual truth."
+    },
+    "familyBackground": {
+      "mr": "देहू येथील महाजन घराण्यात त्यांचा जन्म झाला. दुष्काळात कुटुंबाची मोठी हानी झाली; मात्र त्यांच्या पत्नी आवलीबाईंनी अत्यंत कठीण परिस्थितीतही घर सांभाळून त्यांच्या भक्तीला पाठबळ दिले.",
+      "en": "Born into a merchant family in Dehu, he endured immense personal and financial hardship during famine years, while his wife Avalibai steadfastly supported the household."
+    },
+    "spiritualJourney": {
+      "mr": "भामनाथ व भंडारा डोंगरावर त्यांनी कठोर साधना व चिंतन केले. स्वप्नदृष्टांतात बाबाजी चैतन्य यांच्याकडून त्यांना 'रामकृष्ण हरी' हा मंत्र लाभला. इंद्रायणीत बुडवलेल्या त्यांच्या वह्या तेरा दिवसांनी तरंगून वर आल्याची श्रद्धा वारकरी परंपरेत आहे.",
+      "en": "He meditated deeply on the Bhamnath and Bhandara hills near Dehu and received the 'Ramkrishna Hari' mantra in a spiritual vision from Babaji Chaitanya. Tradition holds that his abhang manuscripts, once submerged in the Indrayani, floated back unharmed after thirteen days."
+    },
+    "contribution": {
+      "mr": "'तुकाराम गाथा' ही मराठी साहित्याची अमूल्य संपत्ती आहे. साध्या, थेट व परखड भाषेत त्यांनी सामाजिक दांभिकतेवर प्रहार केले आणि भक्ती, नीती व समतेचा पुरस्कार केला. त्यांच्या अभंगांचा महाराष्ट्राच्या लोकजीवनावर अमीट ठसा आहे.",
+      "en": "The 'Tukaram Gatha' is a priceless treasure of Marathi literature. In direct, fearless, and poetic language, he challenged hypocrisy and championed devotion, ethics, and equality, leaving a lasting imprint on Maharashtra's cultural life."
+    },
+    "samadhiInfo": {
+      "mr": "इ.स. १६५० मध्ये फाल्गुन वद्य द्वितीयेला देहू येथून त्यांनी सदेह वैकुंठगमन केले. हा दिवस 'तुकाराम बीज' म्हणून ओळखला जातो आणि देहू येथे मोठा उत्सव होतो.",
+      "en": "In 1650 CE on Phalgun Vadya Dwitiya, he departed bodily from Dehu (Vaikunthagamana). Observed as 'Tukaram Beej', this day draws huge gatherings of devotees to Dehu."
+    },
+    "teaching": {
+      "mr": "'जे का रंजले गांजले, त्यासी म्हणे जो आपुले, तोचि साधु ओळखावा' ही संत तुकारामांची शिकवण आहे. सत्य, परोपकार आणि निःस्वार्थ विठ्ठलभक्ती हाच खरा धर्म असल्याचे त्यांनी सांगितले.",
+      "en": "His famous teaching declares that one who embraces the oppressed and suffering as one's own is the true saint. Truthfulness, service to others, and selfless devotion to Vitthal form the essence of his message."
+    }
   },
   {
     "slug": "muktabai",
@@ -122,18 +239,51 @@
       "mr": "संत मुक्ताबाई",
       "en": "Sant Muktabai"
     },
-    "intro": "TODO: थोडक्यात ओळख",
+    "intro": {
+      "mr": "ताटीचे अभंग रचणाऱ्या संत कवयित्री.",
+      "en": "Saint-poetess who composed the Tatiche Abhang."
+    },
     "photo": "/images/saints/muktabai.jpg",
-    "birth": "TODO: वर्ष",
-    "birthplace": "TODO: ठिकाण",
-    "family": "TODO: माहिती",
-    "samadhi": "TODO: ठिकाण, वर्ष",
-    "biography": "TODO: संतांचे चरित्र येथे",
-    "familyBackground": "TODO: माहिती",
-    "spiritualJourney": "TODO: माहिती",
-    "contribution": "TODO: माहिती",
-    "samadhiInfo": "TODO: माहिती",
-    "teaching": "TODO: संतांची शिकवण येथे"
+    "birth": {
+      "mr": "इ.स. १२७९",
+      "en": "1279 CE"
+    },
+    "birthplace": {
+      "mr": "आपेगाव, पैठण जवळ",
+      "en": "Apegaon, near Paithan"
+    },
+    "family": {
+      "mr": "वडील विठ्ठलपंत, आई रुक्मिणीबाई; ज्येष्ठ बंधू निवृत्तीनाथ, ज्ञानेश्वर व सोपानदेव",
+      "en": "Father Vitthalpant, mother Rukminibai; elder brothers Nivruttinath, Dnyaneshwar, and Sopandev"
+    },
+    "samadhi": {
+      "mr": "मेहुण (तापी तीर, मुक्ताईनगर जवळ), इ.स. १२९७",
+      "en": "Mehun (banks of the Tapi, near Muktainagar), 1297 CE"
+    },
+    "biography": {
+      "mr": "संत मुक्ताबाई या वारकरी संप्रदायातील सर्वात तेजस्वी बालयोगिनी व संत कवयित्री होत्या. निवृत्तीनाथ, ज्ञानेश्वर आणि सोपानदेव यांच्या धाकट्या भगिनी असूनही त्यांच्या अलौकिक प्रज्ञेचा सर्व संतांनी गौरव केला आहे. वयाच्या अठराव्या वर्षीच त्यांनी अद्वैत ज्ञानाची परमोच्च पातळी गाठली होती.",
+      "en": "Sant Muktabai was a luminous yogini and saint-poetess of the Warkari tradition. Though the youngest sibling of Nivruttinath, Dnyaneshwar, and Sopandev, her profound spiritual wisdom was revered by all saints of her era."
+    },
+    "familyBackground": {
+      "mr": "आपेगावच्या विठ्ठलपंत व रुक्मिणीबाई यांच्या चार अपत्यांपैकी त्या सर्वात धाकट्या होत्या. समाजाने नाकारलेल्या परिस्थितीतही चारही भावंडांनी परस्पर स्नेहाने आणि ज्ञाननिष्ठेने आध्यात्मिक वाटचाल केली.",
+      "en": "The youngest of four children born to Vitthalpant and Rukminibai of Apegaon, she walked the spiritual path alongside her three brothers despite facing social rejection in childhood."
+    },
+    "spiritualJourney": {
+      "mr": "योगमार्गात प्रगत असलेले १४०० वर्षांचे सिद्धयोगी चांगदेव यांना मुक्ताबाईंनी उपदेश देऊन त्यांचे गुरुत्व स्वीकारले. नामदेवांच्या अहंकाराची परीक्षाही त्यांनी मातीचे मडके तपासण्याच्या प्रसंगातून सहजतेने घेतली.",
+      "en": "Even the seasoned yogi Changdev accepted Muktabai as his spiritual preceptor. She also gently tested and humbled Sant Namdev's spiritual pride, guiding him toward true non-dual realization."
+    },
+    "contribution": {
+      "mr": "ज्ञानेश्वर महाराज रागावून झोपडीचे दार लावून बसले असताना त्यांना समजावण्यासाठी मुक्ताबाईंनी रचलेले 'ताटीचे अभंग' मराठी साहित्यात अजरामर आहेत. 'योगी पावन मनाचा, साही अपराध जनाचा' हे त्यांचे शब्द आजही मार्गदर्शक ठरतात.",
+      "en": "Her 'Tatiche Abhang'—composed to persuade Sant Dnyaneshwar to open his door—remain timeless classics of Marathi literature, teaching forbearance and humility in spiritual life."
+    },
+    "samadhiInfo": {
+      "mr": "ज्ञानेश्वर महाराज व सोपानदेवांच्या समाधीनंतर इ.स. १२९७ मध्ये वैशाख वद्य दशमीला खानदेशातील तापी नदीतीरी मेहुण (मुक्ताईनगर) येथे त्या विजेच्या लखलखाटात अंतर्धान पावल्या, अशी श्रद्धा आहे.",
+      "en": "Following the samadhi of Dnyaneshwar and Sopandev, in 1297 CE on Vaishakh Vadya Dashami at Mehun (near Muktainagar) on the banks of the Tapi river, she merged into the Infinite."
+    },
+    "teaching": {
+      "mr": "संतांनी राग न धरता जगाचे अपराध सहन करावेत आणि विनम्र राहून सर्वांशी प्रेमाने वागावे, ही मुक्ताबाईंची शिकवण आहे. अहंकारविरहित शुद्ध मन हेच खऱ्या योग्याचे लक्षण असल्याचे त्यांनी सांगितले.",
+      "en": "Muktabai taught that a true seeker bears the faults of others with patience, remains humble, and keeps the mind pure and free of ego."
+    }
   },
   {
     "slug": "janabai",
@@ -146,18 +296,51 @@
       "mr": "संत जनाबाई",
       "en": "Sant Janabai"
     },
-    "intro": "TODO: थोडक्यात ओळख",
+    "intro": {
+      "mr": "संत नामदेवांच्या शिष्या व भक्तिरसपूर्ण अभंगकार.",
+      "en": "Disciple of Sant Namdev and composer of devotional abhangs."
+    },
     "photo": "/images/saints/janabai.jpg",
-    "birth": "TODO: वर्ष",
-    "birthplace": "TODO: ठिकाण",
-    "family": "TODO: माहिती",
-    "samadhi": "TODO: ठिकाण, वर्ष",
-    "biography": "TODO: संतांचे चरित्र येथे",
-    "familyBackground": "TODO: माहिती",
-    "spiritualJourney": "TODO: माहिती",
-    "contribution": "TODO: माहिती",
-    "samadhiInfo": "TODO: माहिती",
-    "teaching": "TODO: संतांची शिकवण येथे"
+    "birth": {
+      "mr": "इ.स. १२५८ (अंदाजे)",
+      "en": "c. 1258 CE"
+    },
+    "birthplace": {
+      "mr": "गंगाखेड, जि. परभणी",
+      "en": "Gangakhed, Dist. Parbhani"
+    },
+    "family": {
+      "mr": "वडील दमा, आई करुंड; संत नामदेवांच्या कुटुंबात दासी म्हणून वास्तव्य",
+      "en": "Father Dama, mother Karund; lived as a devotee-helper in Sant Namdev's household"
+    },
+    "samadhi": {
+      "mr": "पंढरपूर, इ.स. १३५०",
+      "en": "Pandharpur, 1350 CE"
+    },
+    "biography": {
+      "mr": "संत जनाबाई या मराठीतील आद्य स्त्री-कवयित्रींपैकी एक आणि 'नामयाची दासी' म्हणून ओळखल्या जाणाऱ्या थोर संत होत्या. दैनंदिन घरकामात व्यस्त राहूनही त्यांनी विठ्ठलभक्तीलाच आपले सर्वस्व मानले आणि सहज, उत्कट अभंग रचले.",
+      "en": "Sant Janabai is one of the earliest women saint-poets of Marathi literature, affectionately known as 'Namayachi Dasi'. While performing daily household chores, she lived in constant communion with Vitthal and composed deeply heartfelt abhangs."
+    },
+    "familyBackground": {
+      "mr": "गंगाखेड येथे दमा व करुंड यांच्या पोटी त्यांचा जन्म झाला. लहानपणीच आई-वडिलांच्या निधनानंतर त्यांना पंढरपुरात संत नामदेवांच्या घरी आणण्यात आले, जिथे त्यांना भक्तिमय वातावरण लाभले.",
+      "en": "Born to Dama and Karund in Gangakhed, she was orphaned young and brought to Sant Namdev's home in Pandharpur, where she grew up in an atmosphere saturated with devotion."
+    },
+    "spiritualJourney": {
+      "mr": "संत नामदेवांना त्यांनी आपले गुरू मानले. जात्यावर दळताना, सडा-सारवण करताना किंवा शेण्या वेचताना साक्षात पांडुरंग आपल्या मदतीला येतो, असा उत्कट सख्यभक्तीचा अनुभव त्यांच्या अभंगांतून प्रकट होतो.",
+      "en": "Accepting Sant Namdev as her spiritual mentor, she experienced Vitthal as an intimate companion who helped her grind grain, sweep the courtyard, and share her daily labor."
+    },
+    "contribution": {
+      "mr": "त्यांच्या नावावर सुमारे साडेतीनशे अभंग प्रसिद्ध आहेत. 'दळिता कांडिता तुज गाईन अनंता' आणि 'स्त्री जन्म म्हणवुनी न व्हावे उदास' यांसारख्या रचनांतून त्यांनी कष्टकरी स्त्रियांना आत्मविश्वास व भक्तीचा मार्ग दाखवला.",
+      "en": "Around 350 abhangs are attributed to her. Through verses that celebrate singing God's name while working, she gave dignity, confidence, and spiritual voice to working women."
+    },
+    "samadhiInfo": {
+      "mr": "संत नामदेवांच्या महासमाधीनंतर इ.स. १३५० मध्ये पंढरपूर येथेच त्यांनी आपला देह ठेवला. गंगाखेड व पंढरपूर येथे आजही त्यांचे स्मरण आदराने केले जाते.",
+      "en": "Following Sant Namdev's samadhi in 1350 CE, she too passed away in Pandharpur. Her memory is honored with deep reverence in both Gangakhed and Pandharpur."
+    },
+    "teaching": {
+      "mr": "ईश्वरभक्तीसाठी वेगळ्या वेळेची किंवा मोठ्या साधनांची गरज नसते; प्रामाणिक कष्ट करता करता मनात देवाचे नाम जपले तरी ईश्वर भेटतो, ही संत जनाबाईंची शिकवण आहे.",
+      "en": "Sant Janabai taught that devotion does not require renouncing daily work; remembering God sincerely amidst honest labor brings divine presence into everyday life."
+    }
   },
   {
     "slug": "savata-mali",
@@ -170,18 +353,51 @@
       "mr": "संत सावता माळी",
       "en": "Sant Savata Mali"
     },
-    "intro": "TODO: थोडक्यात ओळख",
+    "intro": {
+      "mr": "'कांदा मुळा भाजी, अवघी विठाई माझी' हा कर्मयोग सांगणारे संत.",
+      "en": "Saint who taught karma yoga through 'Kanda Mula Bhaji, Avaghi Vithai Majhi'."
+    },
     "photo": "/images/saints/savata-mali.jpg",
-    "birth": "TODO: वर्ष",
-    "birthplace": "TODO: ठिकाण",
-    "family": "TODO: माहिती",
-    "samadhi": "TODO: ठिकाण, वर्ष",
-    "biography": "TODO: संतांचे चरित्र येथे",
-    "familyBackground": "TODO: माहिती",
-    "spiritualJourney": "TODO: माहिती",
-    "contribution": "TODO: माहिती",
-    "samadhiInfo": "TODO: माहिती",
-    "teaching": "TODO: संतांची शिकवण येथे"
+    "birth": {
+      "mr": "इ.स. १२५०",
+      "en": "1250 CE"
+    },
+    "birthplace": {
+      "mr": "अरण (अरणभेंडी), ता. माढा, जि. सोलापूर",
+      "en": "Aran (Aranbhendi), Tal. Madha, Dist. Solapur"
+    },
+    "family": {
+      "mr": "वडील परसोबा, आई नांगिताबाई; पत्नी जनाई",
+      "en": "Father Parsoba, mother Nangitabai; wife Janai"
+    },
+    "samadhi": {
+      "mr": "अरण, इ.स. १२९५ (आषाढ वद्य चतुर्दशी)",
+      "en": "Aran, 1295 CE (Ashadh Vadya Chaturdashi)"
+    },
+    "biography": {
+      "mr": "संत सावता माळी हे संत ज्ञानेश्वरांचे समकालीन ज्येष्ठ वारकरी संत होते. शेती व मळ्यातील कष्टाचे काम करत असतानाच त्यांनी प्रत्येक रोपट्यात आणि पिकात विठ्ठलाचे रूप पाहिले. आपल्या प्रामाणिक श्रमांतूनच त्यांनी परमार्थाची उच्च अवस्था गाठली.",
+      "en": "Sant Savata Mali was a senior contemporary of Sant Dnyaneshwar in the Warkari tradition. Working in his vegetable garden, he saw Vitthal in every plant and crop, attaining spiritual realization through honest labor."
+    },
+    "familyBackground": {
+      "mr": "सोलापूर जिल्ह्यातील अरणभेंडी गावी शेतकरी माळी कुटुंबात त्यांचा जन्म झाला. वडील परसोबा व पत्नी जनाई यांच्यासह ते साधे, कष्टमय आणि भक्तिपूर्ण आयुष्य जगले.",
+      "en": "Born into a farming Mali family in Aranbhendi (Solapur district), he lived a simple, hardworking, and devout life alongside his father Parsoba and wife Janai."
+    },
+    "spiritualJourney": {
+      "mr": "आपल्या मळ्यातील कांदा, मुळा, भाजी, लसूण, मिरची व कोथिंबीर या सर्वांमध्येच त्यांनी विठोबाचे दर्शन घेतले. संत ज्ञानेश्वर व नामदेव महाराज अरण येथे स्वतः त्यांच्या भेटीला आले होते, अशी आख्यायिका आहे.",
+      "en": "He perceived Vitthal in every vegetable and herb of his garden. Tradition recounts that Sant Dnyaneshwar and Sant Namdev personally visited him at Aran."
+    },
+    "contribution": {
+      "mr": "'कांदा मुळा भाजी, अवघी विठाई माझी' हा त्यांचा अभंग वारकरी कर्मयोगाचे सार मानला जातो. कामाचा कोणताही कमीपणा न मानता श्रमाची प्रतिष्ठा त्यांनी समाजात प्रस्थापित केली.",
+      "en": "His famous abhang 'Kanda Mula Bhaji, Avaghi Vithai Majhi' encapsulates the Warkari philosophy of karma yoga, affirming the dignity of manual labor as worship."
+    },
+    "samadhiInfo": {
+      "mr": "इ.स. १२९५ मध्ये आषाढ वद्य चतुर्दशीला अरण येथे त्यांनी समाधी घेतली. आजही अरण येथे त्यांचे भव्य समाधी मंदिर असून दरवर्षी यात्रा भरते.",
+      "en": "In 1295 CE on Ashadh Vadya Chaturdashi, he attained samadhi at Aran, where his samadhi temple remains a major pilgrimage site."
+    },
+    "teaching": {
+      "mr": "स्वतःचे नियत कर्म प्रामाणिकपणे करणे हीच खरी ईश्वरपूजा आहे. देव देवळातच नाही तर कष्टकरी माणसाच्या कामात आणि मनात असतो, ही संत सावता माळींची शिकवण आहे.",
+      "en": "Sant Savata Mali taught that performing one's daily duty with honesty is true worship, and God dwells not only in temples but in sincere work and a pure heart."
+    }
   },
   {
     "slug": "chokhamela",
@@ -194,17 +410,50 @@
       "mr": "संत चोखामेळा",
       "en": "Sant Chokhamela"
     },
-    "intro": "TODO: थोडक्यात ओळख",
+    "intro": {
+      "mr": "समता व भक्तीचा संदेश देणारे संत कवी.",
+      "en": "Saint-poet who preached equality and devotion."
+    },
     "photo": "/images/saints/chokhamela.jpg",
-    "birth": "TODO: वर्ष",
-    "birthplace": "TODO: ठिकाण",
-    "family": "TODO: माहिती",
-    "samadhi": "TODO: ठिकाण, वर्ष",
-    "biography": "TODO: संतांचे चरित्र येथे",
-    "familyBackground": "TODO: माहिती",
-    "spiritualJourney": "TODO: माहिती",
-    "contribution": "TODO: माहिती",
-    "samadhiInfo": "TODO: माहिती",
-    "teaching": "TODO: संतांची शिकवण येथे"
+    "birth": {
+      "mr": "इ.स. १२७३ (अंदाजे)",
+      "en": "c. 1273 CE"
+    },
+    "birthplace": {
+      "mr": "मेहुणपुरी, जि. बुलढाणा",
+      "en": "Mehunpuri, Dist. Buldhana"
+    },
+    "family": {
+      "mr": "पत्नी सोयराबाई, पुत्र कर्ममेळा, बहीण निर्मळा, मेहुणे बंका",
+      "en": "Wife Soyarabai, son Karmamela, sister Nirmala, brother-in-law Banka"
+    },
+    "samadhi": {
+      "mr": "मंगळवेढा (देहावसान); पंढरपूर (समाधी), इ.स. १३३८",
+      "en": "Mangalwedha (passing); Pandharpur (samadhi), 1338 CE"
+    },
+    "biography": {
+      "mr": "संत चोखामेळा हे उपेक्षित समाजातून आलेले महान वारकरी संत कवी होते. तत्कालीन जातीय विषमतेचे तीव्र दुःख सोसूनही त्यांनी विठ्ठलभक्तीचा कधीही त्याग केला नाही. त्यांचे संपूर्ण कुटुंबच अभंग रचना करणारे संतकुटुंब होते.",
+      "en": "Sant Chokhamela was a towering Warkari saint-poet from a marginalized community. Despite enduring severe caste discrimination, his devotion to Vitthal never wavered, and his entire family composed spiritual abhangs."
+    },
+    "familyBackground": {
+      "mr": "बुलढाणा जिल्ह्यातील मेहुणपुरी येथे त्यांचा जन्म झाला व पुढे ते पंढरपुरात वास्तव्यास आले. त्यांची पत्नी संत सोयराबाई, मुलगा कर्ममेळा, बहीण निर्मळा व मेहुणे बंका हे सर्वजण संत परंपरेतील कवी होते.",
+      "en": "Born in Mehunpuri (Buldhana district), he later settled in Pandharpur. His wife Soyarabai, son Karmamela, sister Nirmala, and brother-in-law Banka were all celebrated saint-poets."
+    },
+    "spiritualJourney": {
+      "mr": "मंदिरप्रवेश नाकारला गेला असतानाही ते महाद्वाराबाहेरूनच विठ्ठलाचे दर्शन व कीर्तन करत राहिले. संत नामदेव हे त्यांचे आध्यात्मिक सखा आणि मार्गदर्शक होते. 'ऊस डोंगा परि रस नोहे डोंगा' या शब्दांत त्यांनी बाह्य रूपापेक्षा अंतःकरणाची शुद्धता श्रेष्ठ मानली.",
+      "en": "Denied entry into the temple precincts, he sang and worshipped Vitthal from outside the main gate. Sant Namdev was his close spiritual companion. Through his verse 'Us donga pari ras nohe donga', he affirmed inner purity over outward status."
+    },
+    "contribution": {
+      "mr": "त्यांच्या अभंगांतून सामाजिक समतेचा आवाज आणि अंतःकरणातील तीव्र भक्तीभाव प्रकट होतो. वारकरी संप्रदायातील 'अभंग समतेचा' विचार त्यांनी आपल्या जीवनातून व काव्यातून प्रभावीपणे मांडला.",
+      "en": "His abhangs express both a fearless critique of social inequality and deep devotional surrender, giving powerful voice to the Warkari ideal of spiritual equality."
+    },
+    "samadhiInfo": {
+      "mr": "इ.स. १३३८ मध्ये मंगळवेढा येथील गावकुसाची भिंत कोसळून त्यांचे देहावसान झाले. पुढे संत नामदेवांनी त्यांची अस्थी आणून पंढरपूरच्या विठ्ठल मंदिराच्या महाद्वारासमोर त्यांची समाधी बांधली.",
+      "en": "In 1338 CE, he passed away when a town wall collapsed at Mangalwedha. Sant Namdev brought his remains to Pandharpur and built his samadhi right in front of the Vitthal temple's main entrance."
+    },
+    "teaching": {
+      "mr": "माणसाचे श्रेष्ठत्व हे त्याच्या जन्मावर नव्हे तर त्याच्या भक्तीवर, चारित्र्यावर आणि शुद्ध अंतःकरणावर ठरते, ही संत चोखामेळा यांची अमर शिकवण आहे.",
+      "en": "Sant Chokhamela's enduring teaching is that human worth is measured not by birth or caste, but by devotion, character, and purity of heart."
+    }
   }
 ]

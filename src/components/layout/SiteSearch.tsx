@@ -43,6 +43,7 @@ export function SiteSearch({ entries, labels }: Props) {
             <li key={href} className="border-b border-tan last:border-0">
               <Link
                 href={href}
+                prefetch={true}
                 className="flex min-h-12 items-center justify-between gap-4 rounded-md px-2 py-2 text-base hover:bg-parchment"
               >
                 {title}

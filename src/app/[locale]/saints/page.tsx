@@ -85,6 +85,7 @@ function SaintCard({ saint, eager }: { saint: Saint; eager: boolean }) {
           {/* The link covers the whole card. */}
           <Link
             href={`${pagePaths.saints}/${saint.slug}`}
+            prefetch={true}
             className="after:absolute after:inset-0"
           >
             {saint.name[locale]}

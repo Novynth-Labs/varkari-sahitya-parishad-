@@ -39,7 +39,7 @@ export default async function RootLayout({
   const t = await getTranslations("Common");
 
   return (
-    <html lang={locale} className={fontVariables}>
+    <html lang={locale} className={fontVariables} suppressHydrationWarning>
       <body className="flex min-h-dvh flex-col">
         <a
           href="#main"
